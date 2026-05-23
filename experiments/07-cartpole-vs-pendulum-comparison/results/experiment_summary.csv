@@ -1,0 +1,7 @@
+环境,算法,控制类型,平均回报,回报标准差,评估稳定率
+CartPole-v1,Random,—,—,—,N/A
+CartPole-v1,DQN,值函数 / 离散,—,—,N/A
+CartPole-v1,PPO,策略梯度 / 离散,494.81,16.70,94.0%
+Pendulum-v1,Random,—,—,—,N/A
+Pendulum-v1,DDPG,确定性策略 / 连续,-145.20,71.01,N/A
+Pendulum-v1,SAC,随机策略 / 连续,-144.00,68.12,N/A

@@ -1,0 +1,4 @@
+rollout,return,length,success,gif_path
+1,500.0,500,True,results/ppo_rollout_1.gif
+2,500.0,500,True,results/ppo_rollout_2.gif
+3,500.0,500,True,results/ppo_rollout_3.gif

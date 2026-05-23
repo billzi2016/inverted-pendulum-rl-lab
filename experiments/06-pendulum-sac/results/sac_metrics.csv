@@ -1,0 +1,2 @@
+algorithm,env_id,total_timesteps,learning_rate,buffer_size,batch_size,gamma,tau,ent_coef,final_alpha,seed,eval_episodes,eval_mean_return,eval_std_return,eval_max_return,eval_min_return,eval_median_return,train_episodes,train_mean_return,q_map_min,q_map_max
+SAC,Pendulum-v1,50000,0.0003,100000,256,0.99,0.005,auto,N/A,42,50,-144.003,68.1183,-0.0647,-344.2948,-125.3755,250,-251.1593,-282.9333,-1.2033

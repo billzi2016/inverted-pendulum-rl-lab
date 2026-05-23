@@ -1,0 +1,9 @@
+==========================================
+  notebook : experiments/03-cartpole-ppo/cartpole-ppo.ipynb
+  started  : Sat May 23 10:08:39 EDT 2026
+==========================================
+[NbConvertApp] Converting notebook cartpole-ppo.ipynb to notebook
+[NbConvertApp] WARNING | Timeout waiting for IOPub output
+[NbConvertApp] Writing 490791 bytes to cartpole-ppo.ipynb
+  finished : Sat May 23 10:15:04 EDT 2026
+==========================================

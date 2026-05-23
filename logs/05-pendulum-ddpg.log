@@ -1,0 +1,9 @@
+==========================================
+  notebook : experiments/05-pendulum-ddpg/pendulum-ddpg.ipynb
+  started  : Sat May 23 10:08:39 EDT 2026
+==========================================
+[NbConvertApp] Converting notebook pendulum-ddpg.ipynb to notebook
+[NbConvertApp] WARNING | Timeout waiting for IOPub output
+[NbConvertApp] Writing 306925 bytes to pendulum-ddpg.ipynb
+  finished : Sat May 23 10:17:15 EDT 2026
+==========================================

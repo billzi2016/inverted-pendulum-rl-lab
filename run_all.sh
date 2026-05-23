@@ -1,15 +1,13 @@
 #!/usr/bin/env bash
 # run_all.sh — 并行执行所有实验 notebook
-# 用法：bash run_all.sh
-# 日志：logs/<notebook-name>.log（每个 notebook 独立日志文件）
-# 注意：07 (comparison) 依赖 01-06 的结果，需要等 01-06 完成后再运行
+# 阶段 1：01-06 和 08-11 全部同时并行（10 个）
+# 阶段 2：07 和 12 两个汇总同时并行（依赖阶段 1 结果）
 
 TIMEOUT=7200
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 LOG_DIR="$SCRIPT_DIR/logs"
 mkdir -p "$LOG_DIR"
 
-# 颜色
 GREEN='\033[0;32m'
 RED='\033[0;31m'
 YELLOW='\033[1;33m'
@@ -35,7 +33,6 @@ run_nb() {
             --ExecutePreprocessor.timeout=$TIMEOUT \
             --ExecutePreprocessor.kernel_name=python3 \
             "$name"
-        echo "=========================================="
         echo "  finished : $(date)"
         echo "=========================================="
     } > "$log" 2>&1
@@ -53,34 +50,30 @@ export TIMEOUT LOG_DIR SCRIPT_DIR
 echo "日志目录：$LOG_DIR"
 echo ""
 
-# ── 阶段一：01-06 全部并行 ──────────────────────────────────────────────────
-echo -e "${YELLOW}[阶段 1/3] 一阶倒立摆实验（01-06）并行启动...${NC}"
+# ── 阶段 1：全部训练 notebook 同时并行（01-06 + 08-11，共 10 个）────────────
+echo -e "${YELLOW}[阶段 1/2] 所有训练实验并行启动（01-06 + 08-11）...${NC}"
+
 run_nb experiments/01-cartpole-random-baseline/cartpole-random-baseline.ipynb &
 run_nb experiments/02-cartpole-dqn/cartpole-dqn.ipynb &
 run_nb experiments/03-cartpole-ppo/cartpole-ppo.ipynb &
 run_nb experiments/04-pendulum-random-baseline/pendulum-random-baseline.ipynb &
 run_nb experiments/05-pendulum-ddpg/pendulum-ddpg.ipynb &
 run_nb experiments/06-pendulum-sac/pendulum-sac.ipynb &
-wait
-echo ""
-
-# ── 阶段二：07 对比汇总（依赖 01-06 的结果）────────────────────────────────
-echo -e "${YELLOW}[阶段 2/3] 对比汇总（07）...${NC}"
-run_nb experiments/07-cartpole-vs-pendulum-comparison/comparison.ipynb
-echo ""
-
-# ── 阶段三：08-11 全部并行 ──────────────────────────────────────────────────
-echo -e "${YELLOW}[阶段 3/3] 二阶/三阶实验（08-11）并行启动...${NC}"
 run_nb experiments/08-double-cartpole-ppo/double-cartpole-ppo.ipynb &
 run_nb experiments/09-double-cartpole-sac/double-cartpole-sac.ipynb &
 run_nb experiments/10-triple-cartpole-ppo/triple-cartpole-ppo.ipynb &
 run_nb experiments/11-triple-cartpole-sac/triple-cartpole-sac.ipynb &
+
 wait
 echo ""
 
-# ── 阶段四：12 高阶对比汇总（依赖 08-11 的结果）────────────────────────────
-echo -e "${YELLOW}[阶段 4/4] 高阶对比汇总（12）...${NC}"
-run_nb experiments/12-higher-order-comparison/comparison.ipynb
+# ── 阶段 2：两个汇总同时并行（07 + 12，依赖阶段 1 结果）────────────────────
+echo -e "${YELLOW}[阶段 2/2] 汇总对比并行启动（07 + 12）...${NC}"
+
+run_nb experiments/07-cartpole-vs-pendulum-comparison/comparison.ipynb &
+run_nb experiments/12-higher-order-comparison/comparison.ipynb &
+
+wait
 echo ""
 
 echo "══════════════════════════════════════════════════════"

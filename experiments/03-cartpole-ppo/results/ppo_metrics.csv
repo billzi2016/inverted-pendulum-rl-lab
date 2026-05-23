@@ -1,0 +1,2 @@
+total_timesteps,total_episodes,learning_rate,n_steps,batch_size,n_epochs,clip_range,gae_lambda,gamma,train_mean_return_last100,train_success_rate_last100,eval_mean_return,eval_std_return,eval_median_return,eval_success_rate,eval_episodes,success_threshold,seed
+100000,1565,0.0003,2048,64,10,0.2,0.95,0.99,374.89,0.27,494.81,16.695924652441384,500.0,0.92,100,475,42

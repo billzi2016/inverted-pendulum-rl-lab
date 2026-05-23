@@ -1,0 +1,25 @@
+metric,value
+algorithm,PPO
+device,mps
+total_timesteps,1000000
+n_envs,6
+n_steps,2048
+batch_size,256
+n_epochs,10
+learning_rate,0.0003
+gamma,0.99
+gae_lambda,0.95
+clip_range,0.2
+ent_coef,0.01
+net_arch,"pi=[256,256] vf=[256,256]"
+eval_episodes,20
+eval_avg_return,-16.5803
+eval_std_return,2.2034
+eval_max_return,-13.0513
+eval_avg_length,29.75
+eval_max_length,50
+partial_success_rate,0.0
+full_success_rate,0.0
+train_episodes,34357
+train_avg_return_last100,-16.3987
+seed,42

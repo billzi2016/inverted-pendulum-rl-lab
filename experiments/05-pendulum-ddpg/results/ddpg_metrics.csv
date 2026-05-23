@@ -1,0 +1,2 @@
+algorithm,env_id,total_timesteps,learning_rate,buffer_size,batch_size,gamma,tau,noise_sigma,seed,eval_episodes,eval_mean_return,eval_std_return,eval_max_return,eval_min_return,eval_median_return,train_episodes,train_mean_return,q_map_min,q_map_max
+DDPG,Pendulum-v1,50000,0.001,100000,256,0.99,0.005,0.1,42,50,-145.1971,71.0093,-1.2399,-383.0822,-125.6767,250,-244.0795,-253.6928,6.3263

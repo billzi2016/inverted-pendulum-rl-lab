@@ -1,0 +1,9 @@
+==========================================
+  notebook : experiments/06-pendulum-sac/pendulum-sac.ipynb
+  started  : Sat May 23 10:08:39 EDT 2026
+==========================================
+[NbConvertApp] Converting notebook pendulum-sac.ipynb to notebook
+[NbConvertApp] WARNING | Timeout waiting for IOPub output
+[NbConvertApp] Writing 315823 bytes to pendulum-sac.ipynb
+  finished : Sat May 23 10:26:12 EDT 2026
+==========================================

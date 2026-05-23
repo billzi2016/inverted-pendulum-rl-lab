@@ -1,0 +1,4 @@
+rollout,steps,total_return,n_frames,gif_file,partial_success,full_success
+1,40,-17.035,41,ppo_rollout_01.gif,False,False
+2,35,-14.5644,36,ppo_rollout_02.gif,False,False
+3,24,-16.9235,25,ppo_rollout_03.gif,False,False

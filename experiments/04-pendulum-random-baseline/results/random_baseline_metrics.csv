@@ -1,0 +1,2 @@
+env_id,eval_episodes,steps_per_episode,total_steps,mean_return,std_return,median_return,min_return,max_return,mean_step_reward,std_step_reward,mean_final_angle_rad,mean_final_angle_deg,action_mean,action_std,seed
+Pendulum-v1,200,200,40000,-1221.0461022158818,286.8905939118665,-1178.31488133579,-1825.259042989323,-748.3899211530413,-6.10523051107941,3.69118913506961,1.9664568901062012,112.669677734375,0.003965279137084144,1.1602921874086969,42

@@ -1,0 +1,13 @@
+metric,value
+train_mean_return,62.9556
+train_final_50ep_mean,80.1708
+eval_mean_return,135.47
+eval_std_return,4.9829
+eval_min_return,125.0
+eval_max_return,149.0
+eval_p5_return,127.0
+eval_p95_return,144.0
+eval_success_rate,0.0
+eval_n_success,0.0
+total_timesteps,60000.0
+n_train_episodes,943.0
