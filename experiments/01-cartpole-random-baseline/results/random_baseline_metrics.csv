@@ -1,0 +1,14 @@
+metric,value
+mean_return,23.765
+std_return,14.0542
+min_return,9.0
+max_return,91.0
+p5_return,10.0
+p25_return,14.0
+p50_return,20.0
+p75_return,29.25
+p95_return,51.0
+mean_length,23.765
+success_rate,0.0
+n_success,0.0
+n_episodes,200.0
