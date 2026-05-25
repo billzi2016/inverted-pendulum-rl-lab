@@ -1,0 +1,6 @@
+metric,value
+device,mps
+total_timesteps,100000
+eval_avg_return,9356.378170883741
+eval_return_std,1.7914836674850623
+eval_avg_length,1000.0

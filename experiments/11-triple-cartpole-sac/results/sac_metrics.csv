@@ -1,0 +1,2 @@
+algorithm,env_id,total_timesteps,learning_rate,buffer_size,learning_starts,batch_size,gamma,tau,ent_coef,final_alpha,seed,device,eval_episodes,eval_mean_return,eval_std_return,eval_max_return,eval_min_return,eval_median_return,eval_mean_length,eval_success_count,train_episodes,train_mean_return
+SAC,TripleCartPole-v0,200000,0.0003,500000,10000,256,0.99,0.005,auto,N/A,42,mps,20,-13.8556,1.1408,-12.1957,-15.6591,-14.0639,36.9,0,6417,-16.5958

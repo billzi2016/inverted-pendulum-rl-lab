@@ -1,9 +1,3 @@
-==========================================
-  notebook : experiments/11-triple-cartpole-sac/triple-cartpole-sac.ipynb
-  started  : Sat May 23 10:08:39 EDT 2026
-==========================================
 [NbConvertApp] Converting notebook triple-cartpole-sac.ipynb to notebook
-run_all.sh: line 16: 69273 Terminated: 15          jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=$TIMEOUT --ExecutePreprocessor.kernel_name=python3 "$name"
-  finished : Sat May 23 11:04:14 EDT 2026
-==========================================
-[IPKernelApp] WARNING | Parent appears to have exited, shutting down.
+[NbConvertApp] WARNING | Timeout waiting for IOPub output
+[NbConvertApp] Writing 144829 bytes to triple-cartpole-sac.ipynb

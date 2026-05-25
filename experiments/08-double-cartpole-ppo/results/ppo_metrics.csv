@@ -1,0 +1,2 @@
+algorithm,environment,device,total_timesteps,n_envs,n_steps,batch_size,n_epochs,learning_rate,gamma,gae_lambda,clip_range,eval_avg_return,eval_return_std,eval_median_return,eval_max_return,eval_avg_length,eval_full_step_rate,eval_episodes,seed
+PPO,InvertedDoublePendulum-v5,mps,500000,8,2048,256,10,0.0003,0.99,0.95,0.2,133.35516195394962,35.126720339457755,128.65842085159082,202.87066407112687,15.533333333333333,0.0,30,42
